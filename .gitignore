@@ -1,0 +1,8 @@
+.cache/
+.DS_Store
+*.orig
+build/
+coverage/
+dist/
+node_modules/
+out/
